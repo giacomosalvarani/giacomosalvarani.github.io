@@ -447,5 +447,3 @@ details[open] .pub-abstract summary::before { content: '−'; }
 }
 /* ── CV ── */
 .cv-download { margin-bottom: 18px; }
-.cv-embed { display: block; width: 100%; height: 80vh; min-height: 600px; border: 1px solid var(--rule); margin-bottom: 24px; }
-@media (max-width: 768px) { .cv-embed { height: 70vh; min-height: 420px; } }
